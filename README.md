@@ -2,11 +2,11 @@
 
 67画布是一款 Windows 无限画布工具，用来整理参考图、挑选 GIF 画面和编写 MJ 分镜。素材和工程保存在本机，离线也能编辑。
 
-[查看最新版本](https://github.com/1109701616/your-account-canvas67/releases/latest) · [全部更新记录](https://github.com/1109701616/your-account-canvas67/releases)
+[下载 Windows 便携版](https://github.com/1109701616/your-account-canvas67/releases/download/v1.2.5/Canvas67-v1.2.5-Windows.zip) · [查看最新版本](https://github.com/1109701616/your-account-canvas67/releases/latest) · [全部更新记录](https://github.com/1109701616/your-account-canvas67/releases)
 
 ## 获取软件
 
-本仓库仅发布版本说明。Windows 便携版由发布者通过内部渠道分发。GitHub 自动生成的 Source code 压缩包只包含仓库文件，无法用来安装软件。
+将 ZIP 完整解压到本机可写文件夹，运行 `67画布.exe`。适用于 Windows 10 或 11，需要 .NET Framework 4.6.2 或更高版本和 Microsoft Edge WebView2 运行时。
 
 ## 常用操作
 
@@ -16,12 +16,12 @@
 | 挑选 GIF 画面 | 选中 GIF，按 K 暂停或播放，用左右方向键逐帧查看 |
 | 编写分镜 | 右键选择「MJ分镜」，直接在表格里编辑，将多张图片拖入同一画面格 |
 | 复制给其他软件 | Ctrl + C 复制一张拼图，右键选择「按组复制为独立图片」可得到多个文件 |
-| 备份工程 | Ctrl + S 导出 .mood 文件，Ctrl + O 打开工程 |
+| 保存工程 | Ctrl + S 保存 .mood 文件，Ctrl + Shift + S 另存为，Ctrl + O 打开工程 |
 
-## 接收更新提醒
+## 软件内一键更新
 
-从 1.2.0 起，可在「设置 → 软件更新」查看版本并手动检查更新。若更新源为空，填写 `1109701616/your-account-canvas67`，开启「自动检查更新」并保存。
+从 1.2.5 起，在「设置 → 软件更新」点击「检查更新」。发现新版后点「立即更新」，软件会下载和校验程序，保存本机草稿并重启。
 
-启用后，软件每 12 小时检查一次 GitHub 正式版标签。发现更高版本时，可查看发布说明、稍后提醒或跳过此版。检查更新不会上传工程或素材。
+开启自动检查后，软件每 12 小时检查一次。可以稍后提醒或跳过此版。检查更新不会上传工程或素材。
 
-升级前请备份重要工程，退出旧版，完整解压新版后运行 `67画布.exe`。使用多图分镜后，请用 1.2.0 或更高版本继续编辑。
+1.2.4 及更早版本需手动解压新版一次。更新前如需写回当前 .mood 工程，请先按 Ctrl + S。
