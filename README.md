@@ -2,7 +2,7 @@
 
 67画布是一款 Windows 无限画布工具，用来整理参考图、挑选 GIF 画面和编写 MJ 分镜。素材和工程保存在本机，离线也能编辑。
 
-[下载 Windows 便携版](https://github.com/1109701616/your-account-canvas67/releases/download/v1.2.5/Canvas67-v1.2.5-Windows.zip) · [查看最新版本](https://github.com/1109701616/your-account-canvas67/releases/latest) · [全部更新记录](https://github.com/1109701616/your-account-canvas67/releases)
+[下载 Windows 便携版](https://github.com/1109701616/your-account-canvas67/releases/download/v1.2.6/Canvas67-v1.2.6-Windows.zip) · [查看最新版本](https://github.com/1109701616/your-account-canvas67/releases/latest) · [全部更新记录](https://github.com/1109701616/your-account-canvas67/releases)
 
 ## 获取软件
 
@@ -13,6 +13,7 @@
 | 想做什么 | 操作 |
 | --- | --- |
 | 整理参考图 | 拖入图片或视频，滚轮缩放，按住空格拖动画布，按 F 查看全部 |
+| 聚焦单张图片 | 选中图片后轻按空格，再按一次恢复原视图 |
 | 挑选 GIF 画面 | 选中 GIF，按 K 暂停或播放，用左右方向键逐帧查看 |
 | 编写分镜 | 右键选择「MJ分镜」，直接在表格里编辑，将多张图片拖入同一画面格 |
 | 复制给其他软件 | Ctrl + C 复制一张拼图，右键选择「按组复制为独立图片」可得到多个文件 |
